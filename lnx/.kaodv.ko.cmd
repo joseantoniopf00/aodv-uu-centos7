@@ -1,0 +1,1 @@
+cmd_/root/aodv-uu-0.9.6/lnx/kaodv.ko := ld -r -m elf_x86_64 -T /usr/src/kernels/linux-3.14.1/scripts/module-common.lds --build-id  -o /root/aodv-uu-0.9.6/lnx/kaodv.ko /root/aodv-uu-0.9.6/lnx/kaodv.o /root/aodv-uu-0.9.6/lnx/kaodv.mod.o
